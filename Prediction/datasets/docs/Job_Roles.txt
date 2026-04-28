@@ -1,0 +1,111 @@
+# Diverse Career Paths Reference Guide
+
+This document contains information about the diverse set of career roles predicted by our model, including their typical educational backgrounds and primary responsibilities.
+
+1. **Doctor / Physician**
+   - **Background:** Science / Medical
+   - **Description:** Diagnoses and treats injuries or illnesses. Requires excellent memory, high stamina, and a strong motivation to help others.
+
+2. **Research Scientist**
+   - **Background:** Science / Medical
+   - **Description:** Plans and carries out experiments and investigations in a range of areas. Driven by logic and complex problem solving.
+
+3. **Psychologist**
+   - **Background:** Science / Arts
+   - **Description:** Studies cognitive, emotional, and social processes and behavior by observing, interpreting, and recording how people relate to one another and to their environments.
+
+4. **Pharmacist**
+   - **Background:** Science / Medical
+   - **Description:** Dispenses prescription medications to patients and offers expertise in the safe use of prescriptions.
+
+5. **Environmental Scientist**
+   - **Background:** Science
+   - **Description:** Uses knowledge of natural sciences to protect the environment and human health. Often works outdoors.
+
+6. **Software Engineer**
+   - **Background:** Engineering / Technology
+   - **Description:** Applies principles of engineering to software development, designing and building computer systems and application software.
+
+7. **Civil Engineer**
+   - **Background:** Engineering
+   - **Description:** Designs, builds, and supervises infrastructure projects and systems. Requires mathematical skills and often involves outdoor site work.
+
+8. **Mechanical Engineer**
+   - **Background:** Engineering
+   - **Description:** Designs, develops, builds, and tests mechanical and thermal sensors and devices. 
+
+9. **Product Manager**
+   - **Background:** Engineering / Commerce
+   - **Description:** Identifies the customer need and the larger business objectives that a product or feature will fulfill. Highly creative and big-picture focused.
+
+10. **Data Analyst**
+    - **Background:** Engineering / Mathematics
+    - **Description:** Collects, processes, and performs statistical analyses on large datasets to discover useful information.
+
+11. **Investment Banker**
+    - **Background:** Commerce / Business
+    - **Description:** Helps corporations and governments raise capital. Requires high risk tolerance, high stress management, and is often motivated by money.
+
+12. **Accountant**
+    - **Background:** Commerce
+    - **Description:** Prepares and examines financial records. Highly detail-oriented and structured.
+
+13. **Marketing Manager**
+    - **Background:** Commerce / Arts
+    - **Description:** Estimates the demand for products and services that an organization and its competitors offer. Excellent communication skills required.
+
+14. **Business Consultant**
+    - **Background:** Commerce / General
+    - **Description:** Proposes ways to improve an organization's efficiency. Involves leading teams and problem solving.
+
+15. **Financial Analyst**
+    - **Background:** Commerce
+    - **Description:** Guides businesses and individuals making investment decisions.
+
+16. **Actor / Actress**
+    - **Background:** Arts / General
+    - **Description:** Expresses ideas and portrays characters in theater, film, television, and other performing arts media. Highly creative and extroverted.
+
+17. **Writer / Author**
+    - **Background:** Arts
+    - **Description:** Develops written content for various mediums. Requires high creativity and is often suited for introverted personalities.
+
+18. **Journalist**
+    - **Background:** Arts / Communications
+    - **Description:** Gathers, assesses, creates, and presents news and information. Excellent communication and people skills.
+
+19. **Graphic Designer**
+    - **Background:** Arts / Design
+    - **Description:** Creates visual concepts to communicate ideas that inspire, inform, or captivate consumers.
+
+20. **Teacher / Educator**
+    - **Background:** Arts / General
+    - **Description:** Plans, prepares, and delivers instructional activities that facilitate active learning experiences. Motivated by helping others.
+
+21. **Entrepreneur**
+    - **Background:** General / Any
+    - **Description:** Organizes and operates a business or businesses, taking on greater than normal financial risks in order to do so.
+
+22. **Sales Representative**
+    - **Background:** General / Commerce
+    - **Description:** Sells goods or services for organizations. Extroverted, people-focused, and comfortable with public speaking.
+
+23. **Chef**
+    - **Background:** General / Culinary
+    - **Description:** Directs the preparation, seasoning, and cooking of salads, soups, fish, meats, vegetables, desserts, or other foods. Highly creative, indoor environment.
+
+24. **Mechanic**
+    - **Background:** General / Vocational
+    - **Description:** Inspects, maintains, and repairs vehicles and machinery. High stamina, hands-on work.
+
+25. **Human Resources Specialist**
+    - **Background:** General / Business
+    - **Description:** Recruits, screens, interviews, and places workers. Handles employee relations and training.
+
+26. **Musician / Singer**
+    - **Background:** Arts
+    - **Description:** Plays one or more musical instruments or sings. Requires immense creativity.
+
+27. **Artist**
+    - **Background:** Arts
+    - **Description:** Uses various mediums to create original works of art. Highly creative.
